@@ -12,8 +12,8 @@ Self-custody is a responsibility, not a feature.
 Fix the money, fix the world.
 Stack sats like your freedom depends on it.
 "I've been working on a new electronic cash system that's fully peer-to-peer, with no trusted third party." -Satoshi Nakamoto
-"If Bitcoin breaks 100k you can bet it will break a million" -John McAfee
-"Only buy Bitcoin with money you cannot afford to lose" -Michael Saylor
+"If Bitcoin breaks $100k, you can bet it will break a million." -John McAfee
+"Only buy Bitcoin with money you cannot afford to lose." -Michael Saylor
 1 BTC = 1 BTC
 "All I have to do is buy bitcoin, wait, and that's it?" Yes.
 When in doubt, zoom out
@@ -21,18 +21,18 @@ Bitcoin has no top because fiat has no bottom
 There is no second best
 On May 22, 2010, the first commercial purchase using Bitcoin took place when Laszlo Hanyecz paid 10,000 BTC for two large pizzas
 Anything that is not Bitcoin is not Bitcoin.
-Buy Bitcoin
+Buy Bitcoin.
 Bitcoin will do to banks what email did to the postal industry
 There is no second best
 Only buy Bitcoin with the money you want to keep
 Only 21 million bitcoins will ever exist. This scarcity makes it immune to inflation from over-printing like fiat currencies.
-Unlike gold, Bitcoin’s scarcity is digitally enforced by math and code, making it more predictable than any commodity.
+Unlike gold, Bitcoin's scarcity is digitally enforced by math and code, making it more predictable than any commodity.
 No government or bank can block, freeze, or reverse a Bitcoin transaction if you control your private keys.
 Anyone with an internet connection can use Bitcoin, regardless of where they live or their financial status.
 You don't need a bank to hold your Bitcoin — "be your own bank" by securing it in a digital or hardware wallet.
 If stored properly, Bitcoin is almost impossible to confiscate, unlike gold, cash, or real estate.
-Bitcoin’s network is protected by miners using proof-of-work, making attacks extremely costly and unlikely.
-Bitcoin’s energy use is what makes the network the most secure computer system in history.
+Bitcoin's network is protected by miners using proof-of-work, making attacks extremely costly and unlikely.
+Bitcoin's energy use is what makes the network the most secure computer system in history.
 Every ~4 years, the reward for mining Bitcoin is cut in half, reducing new supply and often driving long-term price appreciation.
 You can carry millions of dollars of Bitcoin across borders in your head by memorizing a 12-word seed phrase.
 All Bitcoin transactions are public and verifiable on the blockchain, making it one of the most transparent financial systems.
@@ -40,5 +40,54 @@ Since 2009, Bitcoin has outperformed stocks, bonds, gold, and real estate, becom
 In countries with hyperinflation like Venezuela and Argentina, Bitcoin gives people a way to preserve wealth.
 Over 100 million people worldwide own Bitcoin, and thousands of businesses accept it for payments.
 The Lightning Network allows instant, nearly free transactions — making Bitcoin scalable for everyday payments.
-While governments print trillions in fiat, Bitcoin’s supply schedule is mathematically fixed and predictable.
+While governments print trillions in fiat, Bitcoin's supply schedule is mathematically fixed and predictable.
 Many investors view Bitcoin as "digital gold," a safe haven against monetary debasement and geopolitical instability.
+When you buy Bitcoin on an exchange, withdraw it to self-custody — exchanges are not wallets.
+Never share your seed phrase with anyone — not your friends, not your bank, not your government.
+A hardware wallet isn't optional for serious Bitcoiners, it's essential.
+The safest Bitcoin is offline Bitcoin — cold storage.
+Verification beats trust — always double check addresses before sending.
+A Bitcoin backup isn't real unless you've tested it.
+Bitcoin doesn't require permission — only your decision to use it.
+Every Bitcoin transaction is final — send carefully.
+The best time to buy Bitcoin was yesterday. The second best time is today.
+Stack sats steadily. Timing the market is a gambler's game.
+Don't trade Bitcoin. Earn it, stack it, and hold it.
+If a deal sounds too good to be true, it's a scam.
+Never type your seed phrase into a computer — ever.
+If you don't understand Bitcoin, you don't understand money.
+Bitcoin teaches responsibility — freedom always comes with it.
+Bitcoin is the separation of money and state.
+Bitcoin is a peaceful revolution.
+Bitcoin mining converts wasted energy into sound money.
+Bitcoin is for everyone — not just the rich.
+The Lightning Network makes Bitcoin usable for everyday payments.
+Bitcoin is borderless — it ignores passports and politics.
+One Bitcoin is divisible into 100 million sats — you don't need a whole coin to start.
+In Bitcoin, patience is more valuable than skill.
+The best Bitcoin strategy? Buy, hold, secure, and chill.
+Bitcoin ETFs launched in 2024 opened the door for trillions in institutional money.
+Bitcoin is hope for billions suffering under broken currencies.
+Hyperinflation turns savers into slaves — Bitcoin sets them free.
+Bitcoin is not an investment — it's a lifeboat.
+There are 56 million millionaires in the world, but only 21 million Bitcoin. What does that mean?
+Bitcoin is open-source money — nobody controls it, everybody can audit it.
+Run a Bitcoin node if you want to defend the network.
+A node is your personal truth machine — trust no one, verify everything.
+The best traders lose to long-term holders.
+Bitcoin grows stronger every time someone tries to stop it.
+In 2140, the last Bitcoin will be mined — and no new supply will ever exist.
+Gold was money for the physical age — Bitcoin is money for the digital age.
+Bitcoin has survived exchange hacks, bans, attacks, and smears — and it still thrives.
+Bitcoin mining is a competition in honesty — cheaters get nothing.
+Countries that adopt Bitcoin early will lead the next century.
+Governments can't ban Bitcoin — they can only ban themselves from using it.
+Education is the best defense against Bitcoin scams.
+One day, people will laugh at the idea of money you can print.
+Bitcoin shrinks the power of corruption by decentralizing trust.
+Every fiat currency in history has failed — Bitcoin is built to outlast them all.
+Don't wait for approval — buy Bitcoin and opt out quietly.
+Bitcoin is a protest without a slogan, a revolution without violence.
+Protect your seed phrase the same way you protect your life savings — because it is.
+Bear markets build conviction. Bull markets test patience.
+Bitcoin isn't a get-rich-quick scheme — it's a don't get poor slowly scheme.
